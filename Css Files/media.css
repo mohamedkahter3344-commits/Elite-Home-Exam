@@ -1,0 +1,256 @@
+/* sm */
+@media (min-width: 567px) {
+  .badge-section::before,
+  .badge-section::after {
+    width: 8%;
+    right: 22%;
+  }
+  .badge-section::after {
+    left: 22%;
+  }
+  #buying .buying-item .Rate-image,
+  #renting .renting-item .Rate-image,
+  #commercial .commercial-item .Rate-image {
+    left: 10%;
+  }
+  #selling .selling-item .Rate-image,
+  #investing .investing-item .Rate-image {
+    left: 88% !important;
+  }
+  #testimonials .badge-section::before {
+    left: 65%;
+  }
+  #testimonials .badge-section::after {
+    left: 28%;
+  }
+
+  #faq .badge-section::before,
+  #contact .badge-section::before {
+    left: 63%;
+  }
+
+  #faq .badge-section::after,
+  #contact .badge-section::after {
+    left: 29%;
+  }
+}
+
+/* md */
+@media (min-width: 768px) {
+  .badge-section::before,
+  .badge-section::after {
+    width: 8%;
+    right: 25%;
+  }
+  .badge-section::after {
+    left: 25%;
+  }
+  #buying .buying-item .Rate-image,
+  #renting .renting-item .Rate-image,
+  #commercial .commercial-item .Rate-image {
+    left: 5%;
+  }
+
+  #buying .buying-item .title-buying p,
+  #selling .selling-item .title-selling p,
+  #renting .renting-item .title-renting p,
+  #investing .investing-item .title-investing p,
+  #commercial .commercial-item .title-commercial p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .carousel-control-next,
+  .carousel-control-prev {
+    opacity: 1 !important;
+  }
+  #faq .badge-section::before,
+  #contact .badge-section::before {
+    left: 60%;
+  }
+
+  #faq .badge-section::after,
+  #contact .badge-section::after {
+    left: 31%;
+  }
+  .accordion {
+    width: 70%;
+  }
+}
+
+/* lg */
+@media (min-width: 992px) {
+  .navbar-expand-lg .navbar-nav .dropdown-menu {
+    position: absolute;
+    transform: translateX(-50%);
+  }
+  nav ul li a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #b95eed;
+    transition: width 0.3s;
+  }
+  .dropdown-menu .features,
+  .dropdown-menu .property-types,
+  .dropdown-menu .popular-location,
+  .dropdown-menu .main-resource {
+    background-color: transparent !important;
+  }
+  .featured-apartament:hover {
+    background-color: #f9fafb;
+    border-radius: 12px;
+  }
+  .resources .resource-item .learn-more {
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    color: #7f22fe;
+    display: block !important;
+  }
+
+  .resources .resource-item.invest .learn-more {
+    color: #00a63e;
+  }
+
+  .resources .resource-item .learn-more i {
+    transition: transform 0.3s;
+  }
+
+  .resources .resource-item:hover .learn-more i {
+    transform: translateX(0.3125rem);
+  }
+  .resources .resource-item:first-child::before,
+  .resources .resource-item:last-child::before,
+  .resources .resource-item.invest::before {
+    position: absolute;
+    content: "";
+    width: 3.125rem;
+    height: 3.125rem;
+    background-color: #f5f3ff;
+    right: -5px;
+    top: -5px;
+    border-bottom-left-radius: 40px;
+    transition: background-color 0.3s;
+  }
+
+  .resources .resource-item.invest::before {
+    background-color: #eefef3;
+  }
+
+  .resources .resource-item.invest:hover::before {
+    background-color: #dafce5;
+  }
+
+  .resources .resource-item:first-child:hover::before,
+  .resources .resource-item:last-child:hover::before {
+    background-color: #e7e3f7;
+  }
+
+  .resources .resource-item:first-child:hover h4 {
+    color: #7f22fe !important;
+  }
+
+  .resources .resource-item:last-child:hover h4 {
+    color: #9810fa;
+  }
+  .resources .resource-item.invest:hover h4 {
+    color: #00a63e;
+  }
+  .dropdown-menu h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.75rem;
+  }
+  nav .links ul li,
+  nav .links ul li a {
+    font-size: 16px !important;
+  }
+  .featured-apartament figcaption h4,
+  .featured-apartament p {
+    font-size: 14px !important;
+    line-height: 20px;
+  }
+  .location-item span {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .location-item p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .resources .resource-item .title-resource .icon-resource {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .resources .resource-item .title-resource h4 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .resources .resource-item p {
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+  }
+  .dropdown-menu {
+    width: 90% !important;
+  }
+  nav .nav-item .nav-link:hover {
+    background-color: transparent;
+  }
+  #home .title h1 {
+    font-size: 3.75rem;
+    line-height: 4.6875rem;
+  }
+  #home .title p {
+    padding-inline: 0;
+  }
+  #home form {
+    width: 75%;
+  }
+  .badge-section::before,
+  .badge-section::after {
+    width: 8%;
+    right: 30%;
+  }
+  .badge-section::after {
+    left: 30%;
+  }
+  .badge-section span {
+    font-size: 0.875rem;
+  }
+  .title h2 {
+    font-size: 3rem;
+    line-height: 3rem;
+  }
+  #testimonials .badge-section::before {
+    left: 60%;
+  }
+  #testimonials .badge-section::after {
+    left: 32%;
+  }
+  #faq .badge-section::before,
+  #contact .badge-section::before {
+    left: 57%;
+  }
+
+  #faq .badge-section::after,
+  #contact .badge-section::after {
+    left: 35%;
+  }
+}
+
+/* xl */
+@media (min-width: 1200px) {
+  #testimonials .badge-section::before {
+    left: 58%;
+  }
+  #testimonials .badge-section::after {
+    left: 33%;
+  }
+}
+
+/* xxl */
+@media (min-width: 1400px) {
+}
