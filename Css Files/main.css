@@ -347,7 +347,8 @@ form select {
   padding: 0.8125rem !important;
 }
 
-.form-control:focus {
+.form-control:focus,
+.form-select:focus {
   border: 0.125rem solid;
   border-color: #8e51ff !important;
   box-shadow: 0 0 0.625rem #8a67cc8c;
@@ -995,11 +996,13 @@ form button:hover {
   color: #364153;
 }
 
-#contact .form-control:focus {
+#contact .form-control:focus,
+#contact .form-select:focus {
   background-color: white;
 }
 
-#contact .form-control {
+#contact .form-control,
+#contact .form-select {
   background-color: #f9fafb;
 }
 
